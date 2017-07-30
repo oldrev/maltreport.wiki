@@ -14,3 +14,5 @@ MaltReport can be installed from [NuGet](https://www.nuget.org/packages/MaltRepo
 ```
 PM> Install-Package MaltReport2
 ```
+
+Then, you are ready to go.
