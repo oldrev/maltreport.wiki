@@ -1,0 +1,16 @@
+# Prerequisites
+
+* Visual Studio 2017: This project is written in C# 7.0 using Microsoft Visual Studio 2017 Community Edition.
+
+# Supported Platform
+
+* .NET Framework 4.6.1
+* .NET Standard 1.6
+
+# Installation
+
+MaltReport can be installed from [NuGet](https://www.nuget.org/packages/MaltReport2) or type following commands in the NuGet Console:
+
+```
+PM> Install-Package MaltReport2
+```
