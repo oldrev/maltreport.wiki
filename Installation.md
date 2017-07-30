@@ -18,3 +18,5 @@ PM> Install-Package MaltReport2
 ```
 
 Then, you are ready to go.
+
+Next, you may want to see how to generate your first document.
