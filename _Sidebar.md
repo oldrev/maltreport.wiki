@@ -1,3 +1,4 @@
 ## Getting Started
-[[Introduction]]
-[[Installation]]
+
+1. [[Introduction]]
+2. [[Installation]]
