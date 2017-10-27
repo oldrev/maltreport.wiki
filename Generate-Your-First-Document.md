@@ -43,7 +43,7 @@ using (var stream = File.OpenRead("EmployeesTemplate.odt"))
 }
 ```
 
-### Step 4: Check the genertated document out:
+### Step 4: Check the generated document out:
 
 ![Generated Document](https://github.com/oldrev/maltreport/raw/dev/screenshots/hello-world/generated.png)
 
