@@ -3,7 +3,7 @@ MaltReport is a library not a framework, that means it could installed by NuGet 
 # Supported Platform
 
 * .NET Framework 4.6.1
-* .NET Standard 1.6
+* .NET Standard 2.0
 
 # Installation
 
