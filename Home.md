@@ -12,7 +12,7 @@ MaltReport is an universal document generator works like Razor for HTML. MaltRep
 
 If you are new to MaltReport, please see the short sample: [[Generate Your First Document]].
 
-Usage & Samples:
+## Usage & Samples:
 
 * [[Generate Your First Document]]
 * [[ODT Document Generation]]
