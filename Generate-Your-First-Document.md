@@ -1,4 +1,8 @@
-### Step 1: Organize your data into Context
+In this sample, I will show you how to use MaltReport to generate your very first document.
+
+# Steps
+
+## Step 1: Organize your data into Context
 
 ```csharp
 var employees = new Employee[]
@@ -21,11 +25,11 @@ var data = new Dictionary<string, object>()
 var context = new TemplateContext(data);
 ```
 
-### Step 2: Prepare your template
+## Step 2: Prepare your template
 
 ![Template](https://github.com/oldrev/maltreport/raw/dev/screenshots/hello-world/template.png)
 
-### Step 3: Load & render your template
+## Step 3: Load & render your template
 
 ```csharp
 
@@ -43,7 +47,7 @@ using (var stream = File.OpenRead("EmployeesTemplate.odt"))
 }
 ```
 
-### Step 4: Check the generated document out:
+## Step 4: Check the generated document out:
 
 ![Generated Document](https://github.com/oldrev/maltreport/raw/dev/screenshots/hello-world/generated.png)
 
