@@ -11,3 +11,11 @@ MaltReport is an universal document generator works like Razor for HTML. MaltRep
 * **Performance**: MaltReport uses [Fluid](https://github.com/sebastienros/fluid) as the text template engine to render your document.
 
 If you are new to MaltReport, please see the short sample: [[Generate Your First Document]].
+
+Usage & Samples:
+
+* [[Generate Your First Document]]
+* [[ODT Document Generation]]
+* [[ODS Document Generation]]
+* [[MS Office DOC Document Generation]]
+* [[MS Office XLS Document Generation]]
