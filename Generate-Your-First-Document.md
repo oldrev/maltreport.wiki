@@ -42,7 +42,6 @@ using (var stream = File.OpenRead("EmployeesTemplate.odt"))
 
     var desktopDir = Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
     var outputFile = Path.Combine(desktopDir, "generated.odt");
-
     result.Save(outputFile);
 }
 ```
